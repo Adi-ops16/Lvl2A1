@@ -18,7 +18,7 @@ const reverseString = (str: string): string => {
 
 type StringOrNumber = string | number
 
-const checkType = (input: unknown) => {
+const checkType = (input: StringOrNumber) => {
     return typeof input === "string" ? "String" : "Number"
 }
 // console.log(checkType(42))
